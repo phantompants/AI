@@ -57,12 +57,12 @@ When a feature needs a service, the skill says so and suggests one.
 
 This skill is free to use. A good cause, if you choose: if it helps you, please consider a voluntary donation to our Variety fundraising team, The Fast and the Fossilized. Donations are entirely optional and do not unlock anything.
 
-- [Donate to The Fast and the Fossilized](https://www.variety4wdqld.com.au/t/thefastandthefossilized)
+- [Donate to The Fast and the Fossilized](https://thefastandthefossilized.com)
 - [JP226 Creative Studio](https://jp226creativestudio.au)
 - [JP226Prints](https://jp226prints.au)
 - [JP226 Prompt Library](https://jp226prompts.au)
 
-Donations are made on the fundraising page for the 2026 Variety 4WD Adventure. We do not collect or handle donations.
+Donations are made on our current Variety fundraising page. We do not collect or handle donations.
 
 ## Licence
 
