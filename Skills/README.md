@@ -24,4 +24,5 @@ Free Claude skills by JP226Prints, organised by category.
 ### Other
 
 - **[jp226-deal-code-finder](other/jp226-deal-code-finder)** v1.00: Find discount codes, promo codes, coupons and deals for an Australian merchant by searching OzBargain and similar Australian deal and coupon sites.
+- **[jp226-mechanical-drawing-package](other/jp226-mechanical-drawing-package)** v1.00: Produces a professional mechanical engineering drawing package (orthographic, isometric, section, detail and exploded views, dimensions, ISO GPS GD&T, BOM, m...
 <!-- jp226-skills:end -->
