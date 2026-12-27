@@ -12,6 +12,7 @@ Free Claude skills by JP226Prints, organised by category.
 
 ### Social Media
 
+- **[jp226-meta-ad-kit](social-media/jp226-meta-ad-kit)** v1.00: Builds a Facebook and Instagram ad kit with wording, picture briefs, audience and budget.
 - **[jp226-video-to-shorts-planner](social-media/jp226-video-to-shorts-planner)** v1.00: Turns one long video into a week of seven distinct vertical Shorts, step by step.
 
 ### Websites
