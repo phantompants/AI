@@ -24,6 +24,7 @@ Free Claude skills by JP226Prints, organised by category.
 ### Other
 
 - **[jp226-ad-breakeven-calculator](other/jp226-ad-breakeven-calculator)** v1.00: Works out the most you can pay per click or per sale for ads on any platform before losing money.
+- **[jp226-ad-report-doctor](other/jp226-ad-report-doctor)** v1.00: Reads an ad report (CSV or screenshot) from any platform and says what to stop, change, keep or wait on.
 - **[jp226-book-ad-kit](other/jp226-book-ad-kit)** v1.01: Builds an Amazon Ads (Sponsored Products) launch kit for a book from its Amazon link - three campaigns, keywords, negative keywords, competitor ASINs, break-...
 - **[jp226-deal-code-finder](other/jp226-deal-code-finder)** v1.00: Find discount codes, promo codes, coupons and deals for an Australian merchant by searching OzBargain and similar Australian deal and coupon sites.
 - **[jp226-mechanical-drawing-package](other/jp226-mechanical-drawing-package)** v1.00: Produces a professional mechanical engineering drawing package (orthographic, isometric, section, detail and exploded views, dimensions, ISO GPS GD&T, BOM, m...
