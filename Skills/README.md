@@ -7,6 +7,7 @@ Free Claude skills by JP226Prints, organised by category.
 
 - **[jp226-charity-car-website](charity-fundraising/jp226-charity-car-website)** v1.04: Plans and builds a fundraising website for a charity themed car or team, such as a charity rally, drive, 4WD adventure or car show entry.
 - **[jp226-charity-rally-theme-planner](charity-fundraising/jp226-charity-rally-theme-planner)** v1.00: Helps a charity rally or drive team choose a car theme, team name and handles, then turns the choice into a one-page theme brief.
+- **[jp226-fundraiser-ad-kit](charity-fundraising/jp226-fundraiser-ad-kit)** v1.00: Writes honest paid or boosted ads for a charity team or fundraising event, with checks for pressure wording and undated totals.
 - **[jp226-fundraising-update-writer](charity-fundraising/jp226-fundraising-update-writer)** v1.00: Writes honest fundraising messages for a charity team or event, such as sponsor requests, thank-yous, milestone updates, social posts and emails.
 
 ### Social Media
